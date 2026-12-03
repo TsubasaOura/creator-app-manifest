@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><title>GitHub App 作成</title></head>
+<body>
+<p>GitHub App「o2cloud-creator-o2srv」の作成ページです。自動で GitHub へ進みます。進まない場合はボタンを押してください。</p>
+<form id="f" action="https://github.com/settings/apps/new" method="post">
+  <input type="hidden" name="manifest" value="{&quot;name&quot;:&quot;o2cloud-creator-o2srv&quot;,&quot;url&quot;:&quot;https://o2srv.net&quot;,&quot;hook_attributes&quot;:{&quot;active&quot;:false},&quot;redirect_url&quot;:&quot;https://portfolio.o2srv.net/creator-app-manifest/callback.html&quot;,&quot;public&quot;:false,&quot;default_permissions&quot;:{&quot;contents&quot;:&quot;write&quot;,&quot;pull_requests&quot;:&quot;write&quot;,&quot;workflows&quot;:&quot;write&quot;}}">
+  <input type="submit" value="GitHub App を作成する">
+</form>
+<script>document.getElementById('f').submit();</script>
+</body>
+</html>
